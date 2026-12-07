@@ -1,0 +1,34 @@
+{
+ "formato": 1,
+ "trimestre": "IV trimestre 2026",
+ "tema": "El don de profecía",
+ "lecciones": [
+  {
+   "id": "L11",
+   "num": 11,
+   "title": "Manifestación profética en momentos cruciales",
+   "para": "Para el 12 de diciembre de 2026",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-11",
+   "cover": "img/cover11.jpg"
+  },
+  {
+   "id": "L12",
+   "num": 12,
+   "title": "Revelaciones proféticas del fin de los tiempos",
+   "para": "Para el 19 de diciembre de 2026",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-18",
+   "cover": "img/cover12.jpg"
+  },
+  {
+   "id": "L13",
+   "num": 13,
+   "title": "Bendiciones de la palabra profética",
+   "para": "Para el 26 de diciembre de 2026",
+   "desde": "2026-12-19",
+   "hasta": "2026-12-25",
+   "cover": "img/cover13.jpg"
+  }
+ ]
+}
